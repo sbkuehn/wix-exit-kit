@@ -1,0 +1,13 @@
+{
+  "name": "wix-exit-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Get a blog out of Wix: export, convert to Markdown, download images, plus redirect old links",
+  "scripts": {
+    "redirect:dev": "wrangler dev --config wrangler.redirect.jsonc",
+    "redirect:deploy": "wrangler deploy --config wrangler.redirect.jsonc"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}

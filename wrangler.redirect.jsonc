@@ -1,0 +1,17 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  // Runs on your OLD domain only. Your new site has its own Worker or host.
+  "name": "old-site-redirect",
+  "main": "redirect-worker.js",
+  "compatibility_date": "2026-12-26",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "old-example.com", "custom_domain": true },
+    { "pattern": "www.old-example.com", "custom_domain": true }
+  ],
+  "vars": {
+    "NEW_SITE": "https://www.example.com",
+    "POST_LIST": "/post/"
+  }
+}

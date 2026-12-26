@@ -1,0 +1,39 @@
+name: Get images from Wix (run once)
+
+# Copy this file to .github/workflows/get-wix-images.yml in your site's repo.
+# Downloads every picture plus attachment your old posts use, then commits them.
+# Running it again only fetches what's missing. Run it before you cancel Wix.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Download
+        id: download
+        continue-on-error: true
+        run: |
+          pip install pillow
+          python3 download_wix_images.py --site .
+      - name: Commit
+        run: |
+          # Commits go out under the name of whoever pressed "Run workflow", with their private GitHub address
+          git config user.name "${{ github.actor }}"
+          git config user.email "${{ github.actor_id }}+${{ github.actor }}@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || { git commit -m "Add post images from Wix" && git push; }
+      - name: Fail if anything could not be downloaded
+        if: steps.download.outcome == 'failure'
+        run: |
+          echo "Some files did not download. The Download step lists them."
+          exit 1

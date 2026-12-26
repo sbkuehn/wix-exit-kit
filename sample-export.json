@@ -1,0 +1,670 @@
+{
+ "exportedAt": "2026-12-26T00:00:00Z",
+ "tags": {
+  "tag-1": "Home Lab",
+  "tag-2": "PowerShell"
+ },
+ "posts": [
+  {
+   "id": "00000000-0000-4000-8000-000000000001",
+   "title": "My First Post: Notes, Tables, plus Code",
+   "slug": "my-first-post",
+   "excerpt": "A sample post that uses every kind of block the converter knows.",
+   "firstPublishedDate": "2021-03-14T15:09:26.000Z",
+   "lastPublishedDate": "2023-06-01T10:00:00.000Z",
+   "tagIds": [
+    "tag-1",
+    "tag-2"
+   ],
+   "hashtags": [
+    "Homelab"
+   ],
+   "media": {
+    "wixMedia": {
+     "image": {
+      "id": "abc123_cover~mv2.png",
+      "url": "https://static.wixstatic.com/media/abc123_cover~mv2.png"
+     }
+    },
+    "displayed": true,
+    "custom": true,
+    "altText": "A rack of small servers on a shelf"
+   },
+   "richContent": {
+    "nodes": [
+     {
+      "type": "PARAGRAPH",
+      "id": "p",
+      "nodes": [
+       {
+        "type": "TEXT",
+        "id": "",
+        "nodes": [],
+        "textData": {
+         "text": "Welcome to the ",
+         "decorations": []
+        }
+       },
+       {
+        "type": "TEXT",
+        "id": "",
+        "nodes": [],
+        "textData": {
+         "text": "sample",
+         "decorations": [
+          {
+           "type": "BOLD",
+           "fontWeightValue": 700
+          }
+         ]
+        }
+       },
+       {
+        "type": "TEXT",
+        "id": "",
+        "nodes": [],
+        "textData": {
+         "text": " post, with ",
+         "decorations": []
+        }
+       },
+       {
+        "type": "TEXT",
+        "id": "",
+        "nodes": [],
+        "textData": {
+         "text": "italics",
+         "decorations": [
+          {
+           "type": "ITALIC",
+           "italicData": true
+          }
+         ]
+        }
+       },
+       {
+        "type": "TEXT",
+        "id": "",
+        "nodes": [],
+        "textData": {
+         "text": " plus a ",
+         "decorations": []
+        }
+       },
+       {
+        "type": "TEXT",
+        "id": "",
+        "nodes": [],
+        "textData": {
+         "text": "link to another post",
+         "decorations": [
+          {
+           "type": "LINK",
+           "linkData": {
+            "link": {
+             "url": "https://www.old-example.com/post/second-post?utm_source=linkedin&id=7",
+             "target": "BLANK"
+            }
+           }
+          }
+         ]
+        }
+       },
+       {
+        "type": "TEXT",
+        "id": "",
+        "nodes": [],
+        "textData": {
+         "text": ".",
+         "decorations": []
+        }
+       }
+      ],
+      "paragraphData": {}
+     },
+     {
+      "type": "PARAGRAPH",
+      "id": "p",
+      "nodes": [
+       {
+        "type": "TEXT",
+        "id": "",
+        "nodes": [],
+        "textData": {
+         "text": "1. This line starts like a list but isn't one.",
+         "decorations": []
+        }
+       }
+      ],
+      "paragraphData": {}
+     },
+     {
+      "type": "HEADING",
+      "id": "h",
+      "nodes": [
+       {
+        "type": "TEXT",
+        "id": "",
+        "nodes": [],
+        "textData": {
+         "text": "Setting Things Up",
+         "decorations": []
+        }
+       }
+      ],
+      "headingData": {
+       "level": 2
+      }
+     },
+     {
+      "type": "CODE_BLOCK",
+      "id": "c",
+      "nodes": [
+       {
+        "type": "TEXT",
+        "id": "",
+        "nodes": [],
+        "textData": {
+         "text": "Get-Service | Where-Object Status -eq 'Running'\n$names = 'a','b'",
+         "decorations": []
+        }
+       }
+      ],
+      "codeBlockData": {}
+     },
+     {
+      "type": "BULLETED_LIST",
+      "id": "b",
+      "nodes": [
+       {
+        "type": "LIST_ITEM",
+        "id": "li",
+        "nodes": [
+         {
+          "type": "PARAGRAPH",
+          "id": "p",
+          "nodes": [
+           {
+            "type": "TEXT",
+            "id": "",
+            "nodes": [],
+            "textData": {
+             "text": "First point",
+             "decorations": []
+            }
+           }
+          ],
+          "paragraphData": {}
+         }
+        ]
+       },
+       {
+        "type": "LIST_ITEM",
+        "id": "li",
+        "nodes": [
+         {
+          "type": "PARAGRAPH",
+          "id": "p",
+          "nodes": [
+           {
+            "type": "TEXT",
+            "id": "",
+            "nodes": [],
+            "textData": {
+             "text": "Second point with ",
+             "decorations": []
+            }
+           },
+           {
+            "type": "TEXT",
+            "id": "",
+            "nodes": [],
+            "textData": {
+             "text": "bold",
+             "decorations": [
+              {
+               "type": "BOLD",
+               "fontWeightValue": 700
+              }
+             ]
+            }
+           }
+          ],
+          "paragraphData": {}
+         }
+        ]
+       }
+      ],
+      "bulletedListData": {
+       "indentation": 0
+      }
+     },
+     {
+      "type": "BULLETED_LIST",
+      "id": "b2",
+      "nodes": [
+       {
+        "type": "LIST_ITEM",
+        "id": "li",
+        "nodes": [
+         {
+          "type": "PARAGRAPH",
+          "id": "p",
+          "nodes": [
+           {
+            "type": "TEXT",
+            "id": "",
+            "nodes": [],
+            "textData": {
+             "text": "A nested point",
+             "decorations": []
+            }
+           }
+          ],
+          "paragraphData": {}
+         }
+        ]
+       }
+      ],
+      "bulletedListData": {
+       "indentation": 1
+      }
+     },
+     {
+      "type": "ORDERED_LIST",
+      "id": "o",
+      "nodes": [
+       {
+        "type": "LIST_ITEM",
+        "id": "li",
+        "nodes": [
+         {
+          "type": "PARAGRAPH",
+          "id": "p",
+          "nodes": [
+           {
+            "type": "TEXT",
+            "id": "",
+            "nodes": [],
+            "textData": {
+             "text": "Step one",
+             "decorations": []
+            }
+           }
+          ],
+          "paragraphData": {}
+         }
+        ]
+       },
+       {
+        "type": "LIST_ITEM",
+        "id": "li",
+        "nodes": [
+         {
+          "type": "PARAGRAPH",
+          "id": "p",
+          "nodes": [
+           {
+            "type": "TEXT",
+            "id": "",
+            "nodes": [],
+            "textData": {
+             "text": "Step two",
+             "decorations": []
+            }
+           }
+          ],
+          "paragraphData": {}
+         }
+        ]
+       }
+      ],
+      "orderedListData": {
+       "indentation": 0
+      }
+     },
+     {
+      "type": "IMAGE",
+      "id": "i",
+      "nodes": [],
+      "imageData": {
+       "image": {
+        "src": {
+         "id": "abc123_diagram~mv2.png"
+        },
+        "width": 1200,
+        "height": 600
+       },
+       "altText": "Diagram of the lab network"
+      }
+     },
+     {
+      "type": "IMAGE",
+      "id": "i2",
+      "nodes": [],
+      "imageData": {
+       "image": {
+        "src": {
+         "id": "abc123_diagram~mv2.png"
+        }
+       },
+       "altText": "The same diagram again"
+      }
+     },
+     {
+      "type": "GALLERY",
+      "id": "g",
+      "nodes": [],
+      "galleryData": {
+       "items": [
+        {
+         "image": {
+          "media": {
+           "src": {
+            "id": "abc123_one~mv2.jpeg"
+           }
+          }
+         },
+         "altText": "First photo"
+        },
+        {
+         "image": {
+          "media": {
+           "src": {
+            "id": "abc123_two~mv2.jpg"
+           }
+          }
+         },
+         "title": "Second photo"
+        }
+       ]
+      }
+     },
+     {
+      "type": "TABLE",
+      "id": "t",
+      "nodes": [
+       {
+        "type": "TABLE_ROW",
+        "id": "r1",
+        "nodes": [
+         {
+          "type": "TABLE_CELL",
+          "id": "c1",
+          "nodes": [
+           {
+            "type": "PARAGRAPH",
+            "id": "p",
+            "nodes": [
+             {
+              "type": "TEXT",
+              "id": "",
+              "nodes": [],
+              "textData": {
+               "text": "Setting",
+               "decorations": []
+              }
+             }
+            ],
+            "paragraphData": {}
+           }
+          ]
+         },
+         {
+          "type": "TABLE_CELL",
+          "id": "c2",
+          "nodes": [
+           {
+            "type": "PARAGRAPH",
+            "id": "p",
+            "nodes": [
+             {
+              "type": "TEXT",
+              "id": "",
+              "nodes": [],
+              "textData": {
+               "text": "Value",
+               "decorations": []
+              }
+             }
+            ],
+            "paragraphData": {}
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "TABLE_ROW",
+        "id": "r2",
+        "nodes": [
+         {
+          "type": "TABLE_CELL",
+          "id": "c3",
+          "nodes": [
+           {
+            "type": "PARAGRAPH",
+            "id": "p",
+            "nodes": [
+             {
+              "type": "TEXT",
+              "id": "",
+              "nodes": [],
+              "textData": {
+               "text": "Port | range",
+               "decorations": []
+              }
+             }
+            ],
+            "paragraphData": {}
+           }
+          ]
+         },
+         {
+          "type": "TABLE_CELL",
+          "id": "c4",
+          "nodes": [
+           {
+            "type": "PARAGRAPH",
+            "id": "p",
+            "nodes": [
+             {
+              "type": "TEXT",
+              "id": "",
+              "nodes": [],
+              "textData": {
+               "text": "443",
+               "decorations": []
+              }
+             }
+            ],
+            "paragraphData": {}
+           }
+          ]
+         }
+        ]
+       }
+      ],
+      "tableData": {}
+     },
+     {
+      "type": "BLOCKQUOTE",
+      "id": "q",
+      "nodes": [
+       {
+        "type": "PARAGRAPH",
+        "id": "p",
+        "nodes": [
+         {
+          "type": "TEXT",
+          "id": "",
+          "nodes": [],
+          "textData": {
+           "text": "A quote worth keeping.",
+           "decorations": []
+          }
+         }
+        ],
+        "paragraphData": {}
+       }
+      ]
+     },
+     {
+      "type": "DIVIDER",
+      "id": "d",
+      "nodes": [],
+      "dividerData": {}
+     },
+     {
+      "type": "VIDEO",
+      "id": "v",
+      "nodes": [],
+      "videoData": {
+       "video": {
+        "src": {
+         "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ&fbclid=xyz"
+        }
+       }
+      }
+     },
+     {
+      "type": "FILE",
+      "id": "f",
+      "nodes": [],
+      "fileData": {
+       "src": {
+        "id": "abc123_4f2c.pdf"
+       },
+       "name": "Lab checklist.pdf",
+       "size": 204800
+      }
+     },
+     {
+      "type": "HTML",
+      "id": "e",
+      "nodes": [],
+      "htmlData": {
+       "html": "<iframe src=\"https://example.org/embed\" width=\"560\" height=\"315\"></iframe>"
+      }
+     },
+     {
+      "type": "COLLAPSIBLE_LIST",
+      "id": "cl",
+      "nodes": [
+       {
+        "type": "COLLAPSIBLE_ITEM",
+        "id": "ci",
+        "nodes": [
+         {
+          "type": "COLLAPSIBLE_ITEM_TITLE",
+          "id": "ct",
+          "nodes": [
+           {
+            "type": "PARAGRAPH",
+            "id": "p",
+            "nodes": [
+             {
+              "type": "TEXT",
+              "id": "",
+              "nodes": [],
+              "textData": {
+               "text": "A question",
+               "decorations": []
+              }
+             }
+            ],
+            "paragraphData": {}
+           }
+          ]
+         },
+         {
+          "type": "COLLAPSIBLE_ITEM_BODY",
+          "id": "cb",
+          "nodes": [
+           {
+            "type": "PARAGRAPH",
+            "id": "p",
+            "nodes": [
+             {
+              "type": "TEXT",
+              "id": "",
+              "nodes": [],
+              "textData": {
+               "text": "An answer.",
+               "decorations": []
+              }
+             }
+            ],
+            "paragraphData": {}
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000000002",
+   "title": "Second Post",
+   "slug": "second-post",
+   "excerpt": "Short one.",
+   "firstPublishedDate": "2021-04-01T12:00:00.000Z",
+   "lastPublishedDate": "2021-04-01T12:00:00.000Z",
+   "tagIds": [
+    "tag-1"
+   ],
+   "richContent": {
+    "nodes": [
+     {
+      "type": "PARAGRAPH",
+      "id": "p",
+      "nodes": [
+       {
+        "type": "TEXT",
+        "id": "",
+        "nodes": [],
+        "textData": {
+         "text": "Short and sweet.",
+         "decorations": []
+        }
+       }
+      ],
+      "paragraphData": {}
+     }
+    ]
+   }
+  }
+ ],
+ "drafts": [
+  {
+   "id": "00000000-0000-4000-8000-000000000003",
+   "title": "An Unfinished Draft",
+   "seoSlug": "an-unfinished-draft",
+   "editedDate": "2026-12-01T09:00:00.000Z",
+   "richContent": {
+    "nodes": [
+     {
+      "type": "PARAGRAPH",
+      "id": "p",
+      "nodes": [
+       {
+        "type": "TEXT",
+        "id": "",
+        "nodes": [],
+        "textData": {
+         "text": "Work in progress.",
+         "decorations": []
+        }
+       }
+      ],
+      "paragraphData": {}
+     }
+    ]
+   }
+  }
+ ],
+ "metrics": {}
+}

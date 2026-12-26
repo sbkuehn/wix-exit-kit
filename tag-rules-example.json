@@ -1,0 +1,16 @@
+{
+  "_about": "Optional. Pass with --rules to add tags plus a topic from each post's title and Wix tags. Each value is a regular expression, matched without regard to case. Topics are checked in order, and the first match wins.",
+  "tags": {
+    "azure": "\\bazure\\b|bicep|\\barm template",
+    "aws": "\\baws\\b|amazon web services|\\bec2\\b|\\bs3\\b",
+    "gcp": "\\bgcp\\b|google cloud",
+    "security": "secur|zero trust|compliance|vulnerab",
+    "powershell": "powershell",
+    "homelab": "homelab|home lab|proxmox|raspberry pi"
+  },
+  "topics": [
+    ["homelab", "homelab|home lab|proxmox|raspberry pi"],
+    ["security", "secur|zero trust|identity"],
+    ["cloud", "azure|aws|gcp|google cloud|cloud"]
+  ]
+}
