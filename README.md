@@ -1,4 +1,4 @@
-# wix-exit-kit
+# Wix Exit Kit
 
 Shannon Eldridge-Kuehn, December 26, 2026
 
