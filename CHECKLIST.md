@@ -33,5 +33,5 @@ Everything in one place, in the order I'd follow next time. The script names poi
 - [ ] Cancel the Wix plan.
 - [ ] Keep renewing your old domain. If the name lapses, every old link breaks, plus someone else could buy the address.
 - [ ] Remove one-time tools, like the image workflow, once their job is done.
-- [ ] Ask Google to drop stale results with its Refresh Outdated Content tool.
+- [ ] Clear stale results for your old domain with the Removals tool in Google Search Console. The domain is still yours, so the Removals tool fits better than Refresh Outdated Content, which is meant for sites you don't own.
 - [ ] Delete the Wix site.
