@@ -19,6 +19,8 @@ Everything in one place, in the order I'd follow next time. The script names poi
 - [ ] Give every image alt text. Search the converted posts for `![](` to find pictures with none.
 - [ ] Scan screenshots plus post text for personal details (email addresses, IP addresses, host names, account IDs) before anything goes public.
 - [ ] Keep slugs the same, so old links map one to one.
+- [ ] Search the converted posts for your old domain plus `wixstatic.com`. Any hit is a link the converter couldn't match, usually to a deleted post, or an image that still loads from Wix.
+- [ ] Check for links to posts that are still drafts. The converter rewrites those, but they lead to a missing page until the draft goes live.
 
 ## Cutting over
 
